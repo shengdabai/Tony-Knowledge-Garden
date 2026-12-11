@@ -12,10 +12,7 @@ const config: QuartzConfig = {
     pageTitleSuffix: " | Z TURNS",
     enableSPA: true,
     enablePopovers: true,
-    analytics: {
-      provider: "google",
-      tagId: "G-LT25GZHFRX",
-    },
+    analytics: null,
     locale: "en-US",
     baseUrl: "notes.zturnsgo.com",
     ignorePatterns: ["private", "templates", ".obsidian", ".publish-excluded", "Projects/PUBLISH-CHECKLIST.md"],
