@@ -97,6 +97,19 @@ export default (() => {
             return resource
           }
         })}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.a7s=window.a7s||function(){(window.a7s.q=window.a7s.q||[]).push(arguments)};",
+          }}
+        />
+        <script
+          defer
+          data-site="s_761sveqx"
+          data-scroll-depth
+          data-outbound-links
+          src="https://a7s.ai/js/a7s.js"
+        />
       </head>
     )
   }
