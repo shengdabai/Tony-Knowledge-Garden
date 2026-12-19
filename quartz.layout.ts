@@ -5,7 +5,7 @@ import * as Component from "./quartz/components"
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [],
-  afterBody: [],
+  afterBody: [Component.ContextualMonetizationCTA()],
   footer: Component.Footer({
     links: {
       "Z TURNS": "https://zturnsgo.com",

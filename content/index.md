@@ -33,7 +33,7 @@ I'm **Tony Sheng** — Chinese language coach, AI product builder, and national-
 I run **[Z TURNS](https://zturnsgo.com)** — a Chinese learning platform for global individuals and teams. I also build AI tools, teach Mandarin one-on-one, and write about the intersection of language, technology, and learning.
 
 → **[[about|Full profile & what I'm building →]]**
-→ [Start learning Chinese](https://zturnsgo.com/start-free.html)
+→ [Start learning Chinese](https://zturnsgo.com/decoder/)
 → [GitHub: @shengdabai](https://github.com/shengdabai)
 → [YouTube: @zturns-zheteng](https://www.youtube.com/@zturns-zheteng)
 
@@ -72,7 +72,7 @@ I run **[Z TURNS](https://zturnsgo.com)** — a Chinese learning platform for gl
 我运营 **[Z TURNS](https://zturnsgo.com)**——一个面向全球个人和企业的中文学习平台。我同时构建 AI 工具、一对一教授普通话，并在语言、技术与学习的交叉点上持续写作。
 
 → **[[about|完整简介与正在构建的项目 →]]**
-→ [开始学中文](https://zturnsgo.com/start-free.html)
+→ [开始学中文](https://zturnsgo.com/decoder/)
 → [GitHub: @shengdabai](https://github.com/shengdabai)
 → [YouTube: @zturns-zheteng](https://www.youtube.com/@zturns-zheteng)
 
