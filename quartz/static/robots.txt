@@ -1,0 +1,20 @@
+# robots.txt for https://notes.zturnsgo.com/
+# Explicitly allow major search engines and AI citation/search crawlers.
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://notes.zturnsgo.com/sitemap.xml
+LLMs: https://notes.zturnsgo.com/llms.txt

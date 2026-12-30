@@ -13,7 +13,7 @@ const config: QuartzConfig = {
     enableSPA: true,
     enablePopovers: true,
     analytics: null,
-    locale: "en-US",
+    locale: "zh-CN",
     baseUrl: "notes.zturnsgo.com",
     ignorePatterns: ["private", "templates", ".obsidian", ".publish-excluded", "Projects/PUBLISH-CHECKLIST.md"],
     defaultDateType: "modified",
@@ -81,6 +81,10 @@ const config: QuartzConfig = {
       Plugin.ContentIndex({
         enableSiteMap: true,
         enableRSS: true,
+      }),
+      Plugin.LlmsTxt({
+        brandUrl: "https://zturnsgo.com",
+        emitRootRobotsTxt: true,
       }),
       Plugin.Assets(),
       Plugin.Static(),
